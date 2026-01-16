@@ -1,0 +1,10 @@
+pandas
+numpy
+json
+matplotlib.pyplot
+mplsoccer 
+statsmodels.api 
+statsmodels.formula.api 
+os
+pathlib
+warnings 
